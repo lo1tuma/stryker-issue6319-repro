@@ -3,7 +3,6 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "generate": "node scripts/generate-widely-used-module.mjs",
         "test": "mocha",
         "test:mutation": "stryker run"
     },

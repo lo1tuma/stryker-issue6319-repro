@@ -6,7 +6,7 @@ Stryker stops with `RangeError: Invalid string length` right after the initial t
 
 This repository hits that limit with one small module that every test goes through:
 
-- `scripts/generate-widely-used-module.mjs` writes `src/widely-used.ts` with 500 functions, which gives 3,503 mutants.
+- `src/widely-used.ts` has 500 small functions, which gives 3,503 mutants.
 - `test/widely-used.test.ts` defines 3,000 mocha tests that all call into that module, so every mutant is covered by all 3,000 tests.
 - Each mocha test id (its full title) is about 110 characters, so the `group` message holds about 1.15 billion characters of test ids.
 
@@ -14,7 +14,6 @@ This repository hits that limit with one small module that every test goes throu
 
 ```shell
 npm ci
-npm run generate
 npx stryker run
 ```
 
