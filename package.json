@@ -1,0 +1,19 @@
+{
+    "name": "stryker-issue6319-repro",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "generate": "node scripts/generate-widely-used-module.mjs",
+        "test": "mocha",
+        "test:mutation": "stryker run"
+    },
+    "devDependencies": {
+        "@stryker-mutator/core": "10.2.0",
+        "@stryker-mutator/mocha-runner": "10.2.0",
+        "@stryker-mutator/typescript-checker": "10.2.0",
+        "@types/mocha": "10.0.10",
+        "@types/node": "24.19.5",
+        "mocha": "12.0.3",
+        "typescript": "6.0.3"
+    }
+}
